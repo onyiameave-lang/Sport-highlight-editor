@@ -1,0 +1,228 @@
+{
+  "title": "Financial Stability Explained: How Shocks Spread",
+  "thumbnail_title": "How Shocks Spread",
+  "description": "A documentary-style explainer on what financial stability means, how risks can spread between markets, banks and households, and what the ECB's November 2026 review says to watch. It includes a clearly dated 2017 European Central Bank interview excerpt under CC BY 3.0, followed by independent narration and graphics. General education only; not investment advice.",
+  "min_duration_seconds": 480,
+  "max_duration_seconds": 600,
+  "timeline": [
+    {
+      "type": "narration",
+      "beats": [
+        {
+          "headline": "When One Shock Reaches Everyone",
+          "subtitle": "Financial stability is about the whole system",
+          "narration": "A bond price falls. A lender tightens credit. A business delays hiring. Those events can be connected, even when each institution looked healthy on its own. Financial stability is the ability of the system to keep doing its essential jobs when shocks arrive. We will use a short, dated central-bank interview, then connect its ideas to the ECB's latest 2026 review.",
+          "visual": "data_scope",
+          "body": "Markets  /  Banks  /  Businesses  /  Households",
+          "broll_query": "financial market analyst reviewing economic charts"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "start": 23,
+      "duration": 37
+    },
+    {
+      "type": "narration",
+      "beats": [
+        {
+          "headline": "First, Put the Clip in Its Time",
+          "subtitle": "This interview is from May 2017",
+          "narration": "Vítor Constâncio was Vice-President of the European Central Bank when this interview was recorded in 2017. He described a period when investors were repricing shares and bonds, and pointed to pressure on banks, borrowers and non-bank funds. Treat those remarks as a historical example, not a description of today's markets. The current picture comes from the ECB's November 2026 review.",
+          "visual": "data_scope",
+          "body": "2017 interview  →  2026 context",
+          "broll_query": "archival financial news interview and economic report"
+        },
+        {
+          "headline": "What Does Stability Mean?",
+          "subtitle": "The system must keep serving the real economy",
+          "narration": "The ECB defines financial stability as a condition where the financial system can withstand shocks and the unwinding of imbalances. The system includes financial intermediaries, markets and the infrastructure that connects them. The point is not to prevent every loss. It is to reduce the chance that disruption to payments, lending or investment becomes severe enough to damage everyday economic activity.",
+          "visual": "shield",
+          "body": "Withstand shocks. Keep essential services working.",
+          "broll_query": "bank payment systems and business transactions"
+        },
+        {
+          "headline": "Stable Does Not Mean Risk-Free",
+          "subtitle": "A resilient system can still absorb losses",
+          "narration": "A bank can fail, a market can fall and a company can default without the whole system becoming unstable. The concern is whether losses trigger a chain reaction: firms sell assets quickly, prices drop further, lenders pull back, and otherwise viable borrowers lose access to funding. Financial stability analysis looks for links that can turn a local problem into a broad interruption.",
+          "visual": "warning",
+          "body": "A shock becomes systemic when it spreads",
+          "broll_query": "connected financial network nodes reacting to shock"
+        },
+        {
+          "headline": "Follow the Connections",
+          "subtitle": "Money moves through several layers",
+          "narration": "Households deposit savings. Banks use funding to make loans and hold securities. Companies borrow through banks or issue bonds. Pension funds, insurers and investment funds also hold those assets, and payment and settlement systems move money between them. A change in one market can affect many balance sheets at once. The review therefore maps exposures across the system, not just one firm's accounts.",
+          "visual": "data_scope",
+          "body": "Savings  →  Funding  →  Credit  →  Payments",
+          "broll_query": "animated financial network connecting banks businesses pensions"
+        },
+        {
+          "headline": "How a Shock Can Travel",
+          "subtitle": "A simple example, not a forecast",
+          "narration": "Imagine borrowing costs rise unexpectedly. A company with a large loan may spend more on interest and cut investment. A lender holding its debt may record a loss. If several lenders respond by reducing credit together, other businesses can struggle to refinance. The example is simplified, but it shows why analysts ask who is exposed, how large the exposure is, and what buffers are available.",
+          "visual": "bank_auth",
+          "body": "Higher costs  →  losses  →  tighter credit",
+          "broll_query": "business owner reviewing loan costs and cash flow"
+        },
+        {
+          "headline": "Bond Prices and Interest Rates",
+          "subtitle": "They often move in opposite directions",
+          "narration": "A fixed-rate bond promises payments set in advance. If new bonds offer higher yields, an older bond with a lower coupon generally becomes less attractive, so its market price can fall. Investors who need to sell may realize a loss. The effect depends on the bond and the investor's position. The 2017 interview described this channel; the mechanics still help explain today's market sensitivity.",
+          "visual": "data_scope",
+          "body": "Yields rise  /  Existing bond prices can fall",
+          "broll_query": "bond yield chart moving upward as bond prices move down"
+        },
+        {
+          "headline": "Debt Makes the Rate Channel Matter",
+          "subtitle": "Refinancing can turn rates into pressure",
+          "narration": "Higher rates do not affect every borrower at once. A fixed-rate loan may be unchanged until it matures; a floating-rate loan can reprice sooner. The risk appears when income cannot keep pace with debt service, or when many borrowers need new financing at the same time. Analysts separate short-term funding needs from long-term solvency, because they call for different responses.",
+          "visual": "warning",
+          "body": "When does the debt reprice?",
+          "broll_query": "household and small business reviewing refinancing documents"
+        },
+        {
+          "headline": "Liquidity Is About Timing",
+          "subtitle": "Cash may be needed before assets mature",
+          "narration": "An institution can own valuable assets and still face a cash shortage today. That is a liquidity problem. It becomes acute when many investors request withdrawals, lenders ask for collateral, or assets can only be sold at a steep discount. A mismatch between when assets pay out and when liabilities can be withdrawn can make a temporary squeeze harder to manage.",
+          "visual": "disconnect",
+          "body": "Cash needed now  /  Assets pay later",
+          "broll_query": "investment fund cash withdrawals and liquid assets"
+        },
+        {
+          "headline": "Banks Are Not the Whole System",
+          "subtitle": "Non-bank finance also carries risk",
+          "narration": "Insurers, pension funds, investment funds and other non-bank institutions provide important financing and investment services. They can also hold similar assets, borrow against securities or rely on markets that become less liquid during stress. The ECB's 2026 review examines bank and non-bank exposures together. Looking outside banks matters because the source of stress may sit elsewhere while still affecting bank funding and credit.",
+          "visual": "data_scope",
+          "body": "Banks  +  funds  +  insurers  +  pensions",
+          "broll_query": "pension fund and bank investment portfolio screens"
+        },
+        {
+          "headline": "Leverage Can Magnify a Move",
+          "subtitle": "Borrowing adds sensitivity to asset prices",
+          "narration": "Leverage means using borrowed money alongside your own capital. It can increase returns when prices rise, but it also makes a given price decline larger relative to the owner's equity. If lenders demand more collateral, a leveraged investor may sell quickly. When many participants have similar trades, their sales can add to market moves and make it harder for others to exit at normal prices.",
+          "visual": "warning",
+          "body": "Small price move  →  larger balance-sheet impact",
+          "broll_query": "financial trader monitoring leveraged positions and collateral"
+        },
+        {
+          "headline": "What the ECB Flagged in November 2026",
+          "subtitle": "Three connected sources of risk",
+          "narration": "The ECB's November 2026 Financial Stability Review highlights risks linked to artificial-intelligence valuations, sovereign borrowers and geoeconomic tensions. It describes these as connected vulnerabilities, not proof that a crisis will happen. The review's job is to raise awareness of where pressure could build, how it might spread and what could make the system more or less resilient.",
+          "visual": "data_scope",
+          "body": "AI valuations  /  Sovereigns  /  Geopolitics",
+          "broll_query": "AI data center government bonds and global trade montage"
+        },
+        {
+          "headline": "Valuations Depend on Expectations",
+          "subtitle": "A repricing can follow if expectations change",
+          "narration": "When a company's market value assumes very strong future earnings, disappointing results can change how investors price its shares. The ECB review discusses this sensitivity in AI-related markets, alongside concentration and late-cycle exuberance. That is a risk scenario, not a verdict on every AI company. The useful question is how broadly financial institutions and funds are exposed if market prices adjust sharply.",
+          "visual": "data_scope",
+          "body": "Expected growth  /  Actual earnings  /  Market price",
+          "broll_query": "technology company valuation chart and AI computing hardware"
+        },
+        {
+          "headline": "Debt Can Link Separate Markets",
+          "subtitle": "Funding needs connect firms, investors and yields",
+          "narration": "The ECB review notes that AI-related debt issuance has grown and may add to bond-market pressures. If large borrowers compete for long-term funding, yields and financing conditions elsewhere can be affected. The report also notes that evidence of crowding out in euro-denominated markets is limited so far. Keeping that distinction matters: a plausible transmission channel is not the same as proof that the effect is already widespread.",
+          "visual": "bank_auth",
+          "body": "A possible channel is not a confirmed outcome",
+          "broll_query": "corporate bond issuance and investor financing"
+        },
+        {
+          "headline": "Sovereign Borrowing Also Matters",
+          "subtitle": "Government funding costs affect the wider system",
+          "narration": "Sovereign bonds are issued by national governments and held by banks, funds and investors around the world. The November 2026 review describes elevated debt, high issuance needs and rising yields as challenges for fiscal sustainability. If bond values fall, holders can face valuation losses. The size and distribution of those exposures differ, so the review examines links between public borrowers and financial institutions.",
+          "visual": "data_scope",
+          "body": "Public debt is held across the financial system",
+          "broll_query": "government bonds auction and sovereign debt market"
+        },
+        {
+          "headline": "Cyber Risk Can Become System Risk",
+          "subtitle": "Shared technology creates shared dependencies",
+          "narration": "Financial firms increasingly depend on digital providers for cloud services, data processing and customer access. The ECB's 2026 review discusses how concentrated third-party providers and AI-related cyber threats can create dependencies across institutions. A disruption at one provider could affect multiple firms at once. Resilience planning therefore includes security, backup arrangements, clear responsibilities and tested ways to keep essential services operating.",
+          "visual": "shield",
+          "body": "One shared provider can connect many firms",
+          "broll_query": "cybersecurity operations center monitoring cloud infrastructure"
+        },
+        {
+          "headline": "What Macroprudential Policy Tries to Do",
+          "subtitle": "Build resilience before pressure peaks",
+          "narration": "The ECB describes macroprudential policy as a way to address systemic risks and preserve financial stability. In practice, authorities monitor vulnerabilities across the system and can use measures intended to limit excessive risk build-up or strengthen resilience. The purpose is not to predict every market move. It is to reduce the chance that common exposures, weak buffers or forced selling turn one shock into a wider disruption.",
+          "visual": "shield",
+          "body": "Spot vulnerabilities  /  Build buffers  /  Limit contagion",
+          "broll_query": "central bank officials reviewing financial stability charts"
+        },
+        {
+          "headline": "How to Read a Risk Review",
+          "subtitle": "Follow the chain from source to impact",
+          "narration": "Start with the report's risk source. Then ask which institutions or borrowers are exposed, how losses or funding pressure could travel, and what could absorb the shock. Check whether the report describes observed evidence, a possible scenario or a policy recommendation. That simple sequence helps separate a warning from a forecast and makes a long technical review easier to discuss clearly.",
+          "visual": "data_scope",
+          "body": "Source  →  Exposure  →  Transmission  →  Buffer",
+          "broll_query": "analyst reading central bank stability review report"
+        },
+        {
+          "headline": "A Review Is Not a Prediction",
+          "subtitle": "Risk monitoring is not certainty",
+          "narration": "A financial stability review does not say that every risk will materialize or that every institution is in trouble. It describes vulnerabilities and channels that could matter under particular conditions. The ECB's November 2026 report also notes that the euro area has shown resilience to recent shocks. Both facts belong in the story: risks can be elevated while the system continues to function.",
+          "visual": "warning",
+          "body": "Vulnerability is not the same as a crisis",
+          "broll_query": "financial analyst balancing risk indicators and resilient markets"
+        },
+        {
+          "headline": "The Main Idea",
+          "subtitle": "Stability depends on connections and buffers",
+          "narration": "The 2017 interview gave a concrete example: changing yields can affect bond prices, institutions and borrowers. The 2026 review examines newer risks, including AI valuations, sovereign funding and cyber dependencies. Across both, the lesson is the same: look beyond a single asset or institution. Ask how shocks spread, who bears losses, and whether the system has enough room to keep essential services running.",
+          "visual": "shield",
+          "body": "See the links. Understand the buffers.",
+          "broll_query": "connected financial system nodes stabilizing after a market shock"
+        },
+        {
+          "headline": "Keep the Context Current",
+          "subtitle": "Financial conditions and risks change",
+          "narration": "This video is general education, not investment, legal or financial advice. The presenter excerpt is from 2017 and the current review discussed here was published in November 2026. Check the linked primary sources for later updates and use information for your own country and circumstances. Financial stability analysis explains system-level risks; it does not tell an individual what to buy or sell.",
+          "visual": "disconnect",
+          "body": "Check dates. Check sources. Keep perspective.",
+          "broll_query": "reader checking latest central bank financial stability report"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Presenter excerpt: European Central Bank, “Financial Stability Review, May 2017 - Interview Vítor Constâncio” (2017), https://www.youtube.com/watch?v=FxkA9HC0W4k ; file and license record: https://commons.wikimedia.org/wiki/File:Financial_Stability_Review,_May_2017_-_Interview_V%C3%ADtor_Const%C3%A2ncio.webm . Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ . This edit uses a 37-second excerpt beginning at 00:23, adds phrase-timed captions, monochrome grading and new narration/graphics. No ECB endorsement is implied.",
+    "Current factual source: European Central Bank, Financial Stability Review, November 2026, https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html . Claims are independently paraphrased; no charts or report images are reused.",
+    "Definition and policy source: European Central Bank, Financial stability and macroprudential policy, https://www.ecb.europa.eu/ecb/orga/tasks/stability/html/index.en.html .",
+    "General education only; not personal financial, investment or legal advice. The historical interview describes the outlook in 2017 and should not be read as a current forecast."
+  ],
+  "editorial_review": {
+    "jurisdiction": "Euro area; adapt or re-check for other countries",
+    "claim_sources": [
+      {
+        "title": "ECB Financial Stability Review, November 2026",
+        "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html"
+      },
+      {
+        "title": "ECB Financial stability and macroprudential policy",
+        "url": "https://www.ecb.europa.eu/ecb/orga/tasks/stability/html/index.en.html"
+      },
+      {
+        "title": "Wikimedia Commons source and license record",
+        "url": "https://commons.wikimedia.org/wiki/File:Financial_Stability_Review,_May_2017_-_Interview_V%C3%ADtor_Const%C3%A2ncio.webm"
+      }
+    ],
+    "claims_verified": true,
+    "verified_on": "2026-12-02",
+    "review_required": "Recheck the ECB review for later developments before publication."
+  },
+  "source_rights": {
+    "source": "European Central Bank, Financial Stability Review, May 2017 - Interview Vítor Constâncio",
+    "source_url": "https://www.youtube.com/watch?v=FxkA9HC0W4k",
+    "license": "Creative Commons Attribution 3.0 Unported (CC BY 3.0), recorded on Wikimedia Commons; the file page says YouTubeReviewBot confirmed the license on 14 February 2020.",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "European Central Bank, title above, 2017, source URL above, CC BY 3.0.",
+    "changes": "Uses a 37-second excerpt starting at 00:23; adds phrase-timed captions, monochrome grading, new narration and animated graphics. No endorsement is implied.",
+    "rights_evidence": "Wikimedia Commons file page lists CC BY 3.0 and a YouTubeReviewBot license check. The page also notes that human review is needed for any derivative-work, trademark or other rights issues in the media.",
+    "rights_verified": false
+  }
+}

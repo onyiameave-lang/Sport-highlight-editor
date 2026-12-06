@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sports-highlight-editor"
+version = "0.1.0"
+description = "Cross-platform sports highlight editor and finance explainer video builder"
+requires-python = ">=3.11"
+dependencies = ["yt-dlp[default]>=2025.11.12"]
+
+[project.optional-dependencies]
+upload = ["google-api-python-client", "google-auth-oauthlib"]
+transcription = ["faster-whisper>=1.1", "av<19"]
+finance-voice = ["kokoro-onnx>=0.6.1", "soundfile>=0.13"]
+
+[project.scripts]
+sports-highlights = "sports_highlights:main"
+finance-video = "finance_video:main"
+finance-queue = "finance_queue:main"
+
+[tool.setuptools]
+py-modules = ["sports_highlights", "finance_video", "finance_queue"]

@@ -1,0 +1,305 @@
+{
+  "title": "Open Banking Explained: How Data Sharing Works and What to Check",
+  "description": "An educational introduction to open banking, using an excerpt from a 2020 CFTE presenter video followed by an independently written explainer on consent, data access and practical checks. Reuse rights for the presenter video are unverified; this sample is a private draft pending permission or license confirmation. Check current UK consumer information against Open Banking's FAQ. This is general education, not personal financial or legal advice.",
+  "min_duration_seconds": 480,
+  "max_duration_seconds": 600,
+  "timeline": [
+    {
+      "type": "narration",
+      "headline": "Open Banking, in Plain English",
+      "subtitle": "What happens when you connect an app to your bank?",
+      "narration": "Think of Open Banking as a secure connection you choose to switch on. An app asks for access, your bank confirms it, and you decide what happens next. Some services only read account information. Others ask you to approve a payment. Those are different jobs, so the permission should match what you came to do. A budgeting app might organize your spending. A payment app might help you check out. The benefit comes from sharing only the information needed for that feature. First, CFTE's presenter Janos Barberis explains the idea. After that, we'll walk through the connection and a short checklist. The added guidance is independent; no endorsement is implied.",
+      "steps": [],
+      "beats": [
+        {
+          "headline": "Open Banking, Simply",
+          "subtitle": "You stay in the driver's seat",
+          "narration": "Think of Open Banking as a secure connection you choose to switch on. An app asks for access, your bank confirms it, and you decide what happens next.",
+          "visual": "phone",
+          "body": "Your account. Your choice.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person using a finance app on smartphone"
+        },
+        {
+          "headline": "One Connection, Two Jobs",
+          "subtitle": "Information sharing and payments differ",
+          "narration": "Some services only read account information. Others ask you to approve a payment. Those are different jobs, so the permission should match what you came to do.",
+          "visual": "data_scope",
+          "body": "Read data  is not the same as  move money",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "phone showing banking transaction list"
+        },
+        {
+          "headline": "A Better Way to See Your Money",
+          "subtitle": "Useful tools need clear boundaries",
+          "narration": "A budgeting app might organize your spending. A payment app might help you check out. The benefit comes from sharing only the information needed for that feature.",
+          "visual": "payment",
+          "body": "Useful access. Clear limits.",
+          "steps": [],
+          "image_key": "wallet_app",
+          "broll_query": "person planning household budget"
+        },
+        {
+          "headline": "We'll Follow the Flow",
+          "subtitle": "Then finish with four practical checks",
+          "narration": "First, CFTE's presenter Janos Barberis explains the idea. After that, we'll walk through the connection and a short checklist. The added guidance is independent; no endorsement is implied.",
+          "visual": "shield",
+          "body": "Understand it. Check it. Control it.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person using finance app on smartphone"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "start": 0,
+      "duration": 314
+    },
+    {
+      "type": "narration",
+      "headline": "Follow the Permission",
+      "subtitle": "A simple way to picture the connection",
+      "narration": "Say you want to connect a money app. Before tapping continue, pause on its request. What feature are you trying to use, and does the access it asks for make sense? A service may ask to view balances or transactions. Another may ask you to approve a payment. These are separate permissions. Check the wording before you approve either one. In a UK Open Banking flow, you should be redirected to your own bank or payment provider to sign in. The third-party app should not ask you to hand over your bank password. After you authenticate, your bank responds to that specific request through a secure connection. The app should receive only the access covered by the permission you accepted. Depending on the request, data could include account details, balances, regular payments or transactions. Don't assume every service asks for the same history. Ask what the app will use the data for, whether it shares it with another company, and how long access lasts. If the explanation is vague, stop and get clarity first. A useful habit is to give an app the smallest scope that still supports the feature you want. More access is not automatically better, and you can take time before agreeing. For a payment, check who gets paid, the amount, and whether it repeats. A data connection does not by itself mean the app can move money. Approve only the payment you intended. If the request doesn't match the feature you chose, don't approve it. Open your bank's official app or type its website address yourself to ask what the request means.",
+      "steps": [],
+      "beats": [
+        {
+          "headline": "Start With the App",
+          "subtitle": "What does it actually need?",
+          "narration": "Say you want to connect a money app. Before tapping continue, pause on its request. What feature are you trying to use, and does the access it asks for make sense?",
+          "visual": "phone",
+          "body": "Start with the task you want done.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person choosing finance app on phone"
+        },
+        {
+          "headline": "Read the Permission",
+          "subtitle": "Viewing data is not the same as paying",
+          "narration": "A service may ask to view balances or transactions. Another may ask you to approve a payment. These are separate permissions. Check the wording before you approve either one.",
+          "visual": "data_scope",
+          "body": "Balance  /  Transactions  /  Payment",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person reviewing mobile banking app"
+        },
+        {
+          "headline": "Authenticate With Your Bank",
+          "subtitle": "Your bank verifies that it is you",
+          "narration": "In a UK Open Banking flow, you should be redirected to your own bank or payment provider to sign in. The third-party app should not ask you to hand over your bank password.",
+          "visual": "bank_auth",
+          "body": "The sign-in belongs with your bank.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "secure bank app sign in smartphone"
+        },
+        {
+          "headline": "A Secure Response Comes Back",
+          "subtitle": "The bank answers the request you approved",
+          "narration": "After you authenticate, your bank responds to that specific request through a secure connection. The app should receive only the access covered by the permission you accepted.",
+          "visual": "shield",
+          "body": "Request  to  Bank  to  Approved access",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "cyber security professional laptop"
+        },
+        {
+          "headline": "Check the Data Scope",
+          "subtitle": "Different apps need different information",
+          "narration": "Depending on the request, data could include account details, balances, regular payments or transactions. Don't assume every service asks for the same history.",
+          "visual": "data_scope",
+          "body": "The request defines the scope.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person reviewing digital account data"
+        },
+        {
+          "headline": "Ask Where It Goes",
+          "subtitle": "Purpose and retention matter too",
+          "narration": "Ask what the app will use the data for, whether it shares it with another company, and how long access lasts. If the explanation is vague, stop and get clarity first.",
+          "visual": "warning",
+          "body": "Purpose  /  Sharing  /  Duration",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person reading privacy settings on phone"
+        },
+        {
+          "headline": "Keep the Permission Small",
+          "subtitle": "Choose only what does the job",
+          "narration": "A useful habit is to give an app the smallest scope that still supports the feature you want. More access is not automatically better, and you can take time before agreeing.",
+          "visual": "data_scope",
+          "body": "Smallest scope that still works.",
+          "steps": [],
+          "image_key": "wallet_app",
+          "broll_query": "person adjusting app privacy settings"
+        },
+        {
+          "headline": "Slow Down at Checkout",
+          "subtitle": "Read the amount and recipient",
+          "narration": "For a payment, check who gets paid, the amount, and whether it repeats. A data connection does not by itself mean the app can move money. Approve only the payment you intended.",
+          "visual": "payment",
+          "body": "Amount  /  Recipient  /  Repeat?",
+          "steps": [],
+          "image_key": "wallet_app",
+          "broll_query": "person paying with phone at checkout"
+        },
+        {
+          "headline": "Something Feels Off?",
+          "subtitle": "Close it and contact your bank directly",
+          "narration": "If the request doesn't match the feature you chose, don't approve it. Open your bank's official app or type its website address yourself to ask what the request means.",
+          "visual": "warning",
+          "body": "Use a contact route you trust.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person checking suspicious message phone"
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "headline": "Before You Connect",
+      "subtitle": "Four checks that help you stay in control",
+      "narration": "Before connecting, look up who operates the service. In the UK, Open Banking says providers in its directory must be authorised or registered with the FCA and meet relevant payment-services requirements. Search the official Open Banking directory or the FCA Register. If you are outside the UK, use your own country's regulator. A familiar logo or polished website is not the same as verification. Look at which accounts and data are included, what the service will do with them, and how long access will last. Check whether information can be passed to another company. If the consent screen leaves out important details or uses wording you don't understand, don't approve yet. Take a screenshot for your own notes and contact the provider through an official route. You should be sent to your own bank to authenticate. Never give your password, one-time passcode or security code to a person who contacts you, or type it into an unfamiliar page. A message that demands immediate action can make it harder to think clearly. Close it, then reach your bank through the app or phone number you already know is genuine. Open Banking says you can withdraw consent through the service or ask your bank to stop access. Find that setting now, while you have time to understand how it works. Stopping future access may not erase information the provider already received. Read its privacy notice or contact it if deletion matters. Keep account alerts on and report anything unexpected. Verify the provider. Understand the exact permission. Authenticate with your bank. Know how to switch access off. These steps help you make an informed choice; they cannot make every app risk-free. This is general education, not personal financial or legal advice. The presenter clip is from 2020, so check current terms and guidance before acting. Use the regulator and consumer information for your own country.",
+      "steps": [],
+      "beats": [
+        {
+          "headline": "Check 1: Verify the Provider",
+          "subtitle": "Find the legal company behind the app",
+          "narration": "Before connecting, look up who operates the service. In the UK, Open Banking says providers in its directory must be authorised or registered with the FCA and meet relevant payment-services requirements.",
+          "visual": "shield",
+          "body": "Check the legal provider, not just the brand.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "modern financial office building exterior"
+        },
+        {
+          "headline": "Use an Official Register",
+          "subtitle": "Rules depend on where you live",
+          "narration": "Search the official Open Banking directory or the FCA Register. If you are outside the UK, use your own country's regulator. A familiar logo or polished website is not the same as verification.",
+          "visual": "warning",
+          "body": "Use your local regulator.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person searching official government website"
+        },
+        {
+          "headline": "Check 2: Read the Consent",
+          "subtitle": "Know exactly what you are sharing",
+          "narration": "Look at which accounts and data are included, what the service will do with them, and how long access will last. Check whether information can be passed to another company.",
+          "visual": "data_scope",
+          "body": "Accounts  /  Data  /  Purpose  /  Time",
+          "steps": [],
+          "image_key": "wallet_app",
+          "broll_query": "person reading app permission screen"
+        },
+        {
+          "headline": "Don't Rush a Confusing Request",
+          "subtitle": "You can leave it for later",
+          "narration": "If the consent screen leaves out important details or uses wording you don't understand, don't approve yet. Take a screenshot for your own notes and contact the provider through an official route.",
+          "visual": "warning",
+          "body": "Confusing? Pause.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person using finance app on smartphone"
+        },
+        {
+          "headline": "Check 3: Protect Your Sign-In",
+          "subtitle": "Keep passwords and codes private",
+          "narration": "You should be sent to your own bank to authenticate. Never give your password, one-time passcode or security code to a person who contacts you, or type it into an unfamiliar page.",
+          "visual": "bank_auth",
+          "body": "Your bank credentials stay with your bank.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person using phone two factor authentication"
+        },
+        {
+          "headline": "Ignore Urgent Pressure",
+          "subtitle": "Verify through a channel you already trust",
+          "narration": "A message that demands immediate action can make it harder to think clearly. Close it, then reach your bank through the app or phone number you already know is genuine.",
+          "visual": "warning",
+          "body": "Pause  /  Close  /  Verify",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person ignoring suspicious text message"
+        },
+        {
+          "headline": "Check 4: Know How to Disconnect",
+          "subtitle": "Find the off switch before you need it",
+          "narration": "Open Banking says you can withdraw consent through the service or ask your bank to stop access. Find that setting now, while you have time to understand how it works.",
+          "visual": "disconnect",
+          "body": "Know where access can be stopped.",
+          "steps": [],
+          "image_key": "cyber_security",
+          "broll_query": "person managing connected apps smartphone"
+        },
+        {
+          "headline": "Stopping Access Has Limits",
+          "subtitle": "Ask how earlier data is handled",
+          "narration": "Stopping future access may not erase information the provider already received. Read its privacy notice or contact it if deletion matters. Keep account alerts on and report anything unexpected.",
+          "visual": "disconnect",
+          "body": "Future access and stored data are different.",
+          "steps": [],
+          "image_key": "wallet_app",
+          "broll_query": "person reading data privacy notice laptop"
+        },
+        {
+          "headline": "Four Checks to Remember",
+          "subtitle": "Verify  /  Understand  /  Protect  /  Disconnect",
+          "narration": "Verify the provider. Understand the exact permission. Authenticate with your bank. Know how to switch access off. These steps help you make an informed choice; they cannot make every app risk-free.",
+          "visual": "shield",
+          "body": "Four useful checks. One informed decision.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person reviewing financial paperwork"
+        },
+        {
+          "headline": "Keep the Context Current",
+          "subtitle": "Rules and terms can change",
+          "narration": "This is general education, not personal financial or legal advice. The presenter clip is from 2020, so check current terms and guidance before acting. Use the regulator and consumer information for your own country.",
+          "visual": "warning",
+          "body": "Check current guidance where you live.",
+          "steps": [],
+          "image_key": "finance_data",
+          "broll_query": "person reading financial regulator website"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Presenter video: CFTE education, “Open Banking Explained,” featuring Janos Barberis (published 2020), https://www.youtube.com/watch?v=G4MtqjX4IQc . The downloaded YouTube metadata contains no video license. Do not publish this presenter excerpt commercially unless CFTE/rightsholders confirm permission or a valid video license is found. This edit adds narration and graphics; no endorsement is implied.",
+    "Music in the original presenter clip: “Colors” by Del, CC BY 3.0, https://soundcloud.com/del-sound and https://bit.ly/colors-del . The description credits this music only; that does not license the video or presenter.",
+    "Icons in the source clip are credited by CFTE to Itim2101, Freepik and Icongeek26 via Flaticon; retain those credits if the relevant graphics remain in the published edit.",
+    "Current UK consumer reference: Open Banking FAQs, https://www.openbanking.org.uk/faqs/ . Accessed for this draft on 2 December 2026.",
+    "General education only; not personal financial, investment or legal advice. Check the latest rules and the relevant regulator in your jurisdiction.",
+    "Narration voice model: Kokoro-82M v1.0 weights (Apache-2.0), run locally with kokoro-onnx (MIT); https://huggingface.co/hexgrad/Kokoro-82M and https://github.com/thewh1teagle/kokoro-onnx ."
+  ],
+  "editorial_review": {
+    "jurisdiction": "United Kingdom; adapt or re-check for other countries",
+    "claim_sources": [
+      {
+        "title": "Open Banking FAQs",
+        "url": "https://www.openbanking.org.uk/faqs/"
+      },
+      {
+        "title": "FCA Financial Services Register",
+        "url": "https://register.fca.org.uk/"
+      }
+    ],
+    "claims_verified": false,
+    "verified_on": null,
+    "review_required": "Check every regulatory, financial and safety claim against current primary sources before publishing."
+  },
+  "source_rights": {
+    "source": "CFTE education, Open Banking Explained, featuring Janos Barberis",
+    "source_url": "https://www.youtube.com/watch?v=G4MtqjX4IQc",
+    "license": "Unverified: downloaded YouTube metadata has no video license; the description labels only the music CC BY 3.0.",
+    "license_url": "",
+    "attribution": "CFTE, “Open Banking Explained,” featuring Janos Barberis (2020), https://www.youtube.com/watch?v=G4MtqjX4IQc . Acknowledging the source is not a grant of reuse rights. The description credits music “Colors” by Del under CC BY 3.0 and icons by Itim2101, Freepik and Icongeek26 via Flaticon; verify those assets separately.",
+    "changes": "Adds independent narration, phrase-timed captions and visual edits. No endorsement is implied.",
+    "review_required": "Get written permission or verify an applicable video license from the relevant rights holders. Separately check embedded music and icon licenses, then preserve evidence before setting rights_verified to true.",
+    "rights_evidence": "Downloaded yt-dlp metadata: license and license_url are null. The YouTube description identifies CC BY 3.0 for the music only, not the video.",
+    "rights_verified": false
+  }
+}

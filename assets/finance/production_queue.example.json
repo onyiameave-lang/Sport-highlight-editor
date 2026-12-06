@@ -1,0 +1,13 @@
+{
+  "defaults": {
+    "ffmpeg": "tools/ffmpeg-9.1-essentials_build/bin/ffmpeg.exe",
+    "channel_profile": "assets/finance/channel_profile.example.json"
+  },
+  "videos": [
+    {
+      "name": "Open Banking Explainer",
+      "project": "assets/finance/open_banking_explainer.json",
+      "source_video": "assets/source_videos/finance/open_banking_mentor.mp4"
+    }
+  ]
+}

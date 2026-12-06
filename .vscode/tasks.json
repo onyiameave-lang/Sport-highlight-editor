@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build 10-minute basketball highlights",
+			"type": "shell",
+			"command": "C:\\Users\\HP\\Documents\\basketball channel\\.venv-win\\Scripts\\python.exe",
+			"args": [
+				"basketball_highlights.py",
+				"https://www.youtube.com/watch?v=N-eE7ZwTuno",
+				"--minutes",
+				"10",
+				"--quality",
+				"high",
+				"--selection-mode",
+				"combined",
+				"--no-watermark"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
