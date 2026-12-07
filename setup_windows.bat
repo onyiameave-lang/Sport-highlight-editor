@@ -29,10 +29,13 @@ if not defined FFMPEG_EXE (
     for /f "delims=" %%F in ('where ffmpeg.exe 2^>nul') do if not defined FFMPEG_EXE set "FFMPEG_EXE=%%F"
 )
 if not defined FFMPEG_EXE (
-    echo FFmpeg was not found.
-    echo Install a Windows build from https://ffmpeg.org/download.html
-    echo Or copy the contents of its bin folder into tools\ffmpeg\bin in this project.
-    goto :failed
+    echo FFmpeg was not found. Setup will download and install it automatically.
+    powershell.exe -NoProfile -ExecutionPolicy Bypass -File "tools\install_ffmpeg.ps1"
+    if errorlevel 1 (
+        echo Automatic FFmpeg setup failed. Check your internet connection and try again.
+        goto :failed
+    )
+    set "FFMPEG_EXE=%CD%\tools\ffmpeg\bin\ffmpeg.exe"
 )
 
 for %%F in ("%FFMPEG_EXE%") do set "FFPROBE_EXE=%%~dpFffprobe.exe"

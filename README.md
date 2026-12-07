@@ -34,8 +34,8 @@ For sources you own or are licensed to edit, a local video file can be used inst
 This is a computer program, not a website. You only need to set it up once on each Windows computer:
 
 1. Open the GitHub project page, choose **Code**, then **Download ZIP**. Extract the ZIP to a normal folder, such as Documents. You do not need to install Git.
-2. Install [Python 3.12](https://www.python.org/downloads/windows/) and [Node.js 22 or newer](https://nodejs.org/). During Python setup, include the Python Launcher or add Python to PATH. Download a Windows build of [FFmpeg](https://ffmpeg.org/download.html) that includes both `ffmpeg.exe` and `ffprobe.exe`. Either add FFmpeg to Windows PATH, or extract it and copy everything inside its `bin` folder into `tools\ffmpeg\bin` inside this project folder.
-3. Double-click `setup_windows.bat`. It checks for the required tools and installs the project packages. If it reports a missing tool, follow the link it prints, install the tool, then run setup again.
+2. Install [Python 3.12](https://www.python.org/downloads/windows/) and [Node.js 22 or newer](https://nodejs.org/). During Python setup, include the Python Launcher or add Python to PATH.
+3. Double-click `setup_windows.bat`. If FFmpeg is not already installed, setup downloads and installs the FFmpeg essentials build automatically (about 113 MB). It then installs the project packages. If it reports a missing tool, follow the instructions it prints and run setup again.
 4. Double-click `Run Basketball Highlights.bat`. Paste a YouTube URL or the full path to a local video file you have permission to edit. For local files, paste the path without quotation marks.
 5. Wait for processing to finish, then open `output\basketball` inside the project folder. The default run looks across the source video for candidate moments and targets about 20 minutes of highlights. Review the full result; automated selection can miss good plays or include poor cuts.
 
