@@ -12,10 +12,14 @@ if not defined PYTHON_CMD (
     py -3.11 --version >nul 2>&1
     if not errorlevel 1 set "PYTHON_CMD=py -3.11"
 )
+if not defined PYTHON_CMD set "PYTHON_VERSION="
+if not defined PYTHON_CMD for /f "tokens=2" %%V in ('python --version 2^>nul') do set "PYTHON_VERSION=%%V"
+if "%PYTHON_VERSION:~0,4%"=="3.12" set "PYTHON_CMD=python"
+if "%PYTHON_VERSION:~0,4%"=="3.11" set "PYTHON_CMD=python"
 if not defined PYTHON_CMD (
     echo Python 3.11 or 3.12 was not found.
     echo Install it from https://www.python.org/downloads/windows/
-    echo Keep the Python Launcher option enabled, then reopen this folder and try again.
+    echo Include the Python Launcher or add Python to PATH, then reopen this folder and try again.
     goto :failed
 )
 
